@@ -1,0 +1,14 @@
+{
+  "name": "iot-vehicle-tracking-system",
+  "version": "1.0.0",
+  "private": true,
+  "description": "IoT Vehicle Tracking & Theft Prevention System (ESP32 + NEO-6M + MQTT + Node.js + React)",
+  "scripts": {
+    "install:all": "npm --prefix backend install && npm --prefix frontend install && npm --prefix simulator install",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "dev:simulator": "npm --prefix simulator start",
+    "build:frontend": "npm --prefix frontend run build",
+    "test:backend": "npm --prefix backend test"
+  }
+}

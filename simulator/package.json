@@ -1,0 +1,13 @@
+{
+  "name": "fleetguard-simulator",
+  "version": "1.0.0",
+  "description": "GPS & MQTT Vehicle Telemetry Simulator for IoT Vehicle Tracking System",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "mqtt": "^5.10.3"
+  }
+}

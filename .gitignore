@@ -24,3 +24,6 @@ build/
 .vscode/
 .idea/
 
+
+database/*.db-shm
+database/*.db-wal
